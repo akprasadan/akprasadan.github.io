@@ -1,10 +1,10 @@
 ---
 title: "Publications"
 bibliography: publications.bib
+csl: chicago-author-date.csl
 nocite: |
   @*
-format:
-  html
+format: html
 ---
 
 ::: {#refs}
