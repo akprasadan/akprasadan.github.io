@@ -10,6 +10,9 @@ about:
       - icon: book
         text: Google Scholar
         href: https://scholar.google.com/citations?user=006HWpcAAAAJ&hl=en&oi=ao
+      - icon: github
+        text: GitHub
+        href: https://github.com/akprasadan
       - icon: linkedin
         text: LinkedIn
         href: https://www.linkedin.com/in/akshay-p-a91373156
@@ -18,8 +21,8 @@ about:
         href: mailto:akprasadan@gmail.com
 ---
 
-Welcome! My name is Akshay and I'm a Postdoctoral Fellow at [Simon Fraser University](https://www.sfu.ca/) (SFU) in Burnaby, British Columbia, Canada, advised by Donald Estep. I recently obtained my PhD in Statistics \& Data Science from [Carnegie Mellon University](https://www.cmu.edu/dietrich/statistics-datascience/index.html) (CMU) in Pittsburgh, PA, which is where I also grew up. I have an undergraduate degree in Mathematics and Economics from [The Ohio State University](https://www.osu.edu/).
+Welcome! My name is Akshay and I'm a Postdoctoral Fellow at [Simon Fraser University](https://www.sfu.ca/) (SFU) in Burnaby, British Columbia, Canada, advised by [Donald Estep](https://canssi.ca/don-estep/). I recently obtained my PhD in Statistics & Data Science from [Carnegie Mellon University](https://www.cmu.edu/dietrich/statistics-datascience/index.html) (CMU) in Pittsburgh, PA (my hometown), advised by [Matey Neykov](https://mateyneykov.com/). I have an undergraduate degree in Mathematics and Economics from [The Ohio State University](https://www.osu.edu/).
 
-At SFU, I am working on statistical calibration via stochastic inversion, applied to physical process models. My PhD thesis was about minimax optimal shape-constrained mean estimation, with extensions for sub-Gaussian noise, adversarial contamination, and non-parametric regression. During my PhD, I additionally applied survival analysis techniques (multistate and joint models) to cancer immunotherapy data, as part of a [CMU-Novartis collaboration](https://www.cmu.edu/dietrich/news/news-stories/2020/june/greenhouse-novartis.html). I was also a statistician for 1.5 years at the [Karikari Lab](https://karikarilab.org/) at [UPMC](https://www.upmc.com/), where researchers are exploring the use of blood-based biomarkers as diagnostic tools for Alzheimer's Disease. For more details, check out the [Research](research.qmd) and [Industry](industry.qmd) pages. 
+At SFU, I am working on the calibration of computer models for physical processes using Bayesian techniques. My PhD thesis was about minimax optimal shape-constrained mean estimation, with extensions for sub-Gaussian noise, adversarial contamination, and non-parametric regression. During my PhD, I additionally applied survival analysis techniques (multistate and joint models) to cancer immunotherapy data, as part of a [CMU-Novartis collaboration](https://www.cmu.edu/dietrich/news/news-stories/2020/june/greenhouse-novartis.html). I was also a statistician for 1.5 years at the [Karikari Lab](https://karikarilab.org/) at [UPMC](https://www.upmc.com/), where researchers are exploring the use of blood-based biomarkers as diagnostic tools for Alzheimer's disease. For more details, check out the [Research](research.qmd) and [Industry](industry.qmd) pages. 
 
-My non-statistical hobbies include playing [Advance Wars by Web](https://awbw.amarriner.com/) (a competitive adaptation of a classic GBA game) and Escape by Tarkov, as well as researching stocks. I also have a [Blog](posts.qmd) for some opinions and tutorials on data visualization.
+My non-statistical hobbies include playing [Advance Wars by Web](https://awbw.amarriner.com/) (a competitive adaptation of a classic game series for the Game Boy Advance and DS) and Escape from Tarkov, as well as researching stocks. I also have a [Blog](posts.qmd) for some opinions and tutorials on data visualization.
